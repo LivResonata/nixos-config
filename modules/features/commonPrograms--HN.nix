@@ -98,7 +98,6 @@
               previewMessage.enable = true;
               quickMention.enable = true;
               webScreenShareFixes.enable = true;
-              youtubeAdblock.enable = true;
 
               ### Upper Case
               clearUrls.enable = true;
