@@ -42,6 +42,15 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    # Luciole - A smooth, native Wayland file manager.
+    luciole = {
+      # Point to the latest Git commit. May have cache misses.
+      # url = "github:noctalia-dev/luciole";
+
+      # Point to the latest cached Git commit from Luciole's Cachix.
+      url = "github:noctalia-dev/luciole/cachix";
+    };
+
     ## Mango - A fast, feature-rich Wayland compositor built on dwl.
     mangowm = {
       url = "github:mangowm/mango";
@@ -60,7 +69,7 @@
 
     ## Noctalia Shell - A sleek and minimal desktop shell thoughtfully crafted for Wayland
     noctalia = {
-      #  Point to the latest Git commit. May have cache misses.
+      # Point to the latest Git commit. May have cache misses.
       #url = "github:noctalia-dev/noctalia";
 
       # Point to the latest cached Git commit from Noctalia's Cachix.

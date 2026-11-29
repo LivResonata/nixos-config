@@ -41,6 +41,10 @@
         };
       };
 
+      imports = [
+        inputs.luciole.nixosModules.default
+      ];
+
       config = {
         environment = {
           pathsToLink = [
@@ -167,22 +171,28 @@
           ];
         };
 
-        programs.noctalia = {
-          enable = true;
-          package = inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default; # From provided flake.
-          systemd.enable = false;
+        programs = {
+          luciole.enable = true;
 
-          /*
-            Contains the following required services:
-            - networking.networkmanager.enable = lib.mkDefault true;
-            - hardware.bluetooth.enable = lib.mkDefault true;
-            - services.upower.enable = lib.mkDefault true;
-            - services.power-profiles-daemon.enable = lib.mkDefault true;
-          */
-          recommendedServices.enable = true;
+          noctalia = {
+            enable = true;
+            package = inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default; # From provided flake.
+            systemd.enable = false;
+
+            /*
+              Contains the following required services:
+              - networking.networkmanager.enable = lib.mkDefault true;
+              - hardware.bluetooth.enable = lib.mkDefault true;
+              - services.upower.enable = lib.mkDefault true;
+              - services.power-profiles-daemon.enable = lib.mkDefault true;
+            */
+            recommendedServices.enable = true;
+          };
         };
 
         services = {
+          gvfs.enable = true;
+
           displayManager.noctalia-greeter = {
             /*
               Enables the following required services:
