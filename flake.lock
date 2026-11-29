@@ -775,10 +775,10 @@
     "sensitivesSecrets": {
       "flake": false,
       "locked": {
-        "lastModified": 1792345760,
-        "narHash": "sha256-UxcLMhSy05Ntc4MC6uNmYapZXsdtLYQP7vCvCQNA8ls=",
+        "lastModified": 1795884241,
+        "narHash": "sha256-zBZCuj0Zr3TmWUTc3H7j1paYjtQdGpFC+C13Kee948Q=",
         "ref": "main",
-        "rev": "364d15574fa3728e51b005b4511d4d05c6abd5d7",
+        "rev": "8b605e3d12cfad658a07a886219d92b41ed62ee9",
         "shallow": true,
         "type": "git",
         "url": "ssh://git@github.com/LivResonata/nixos-secrets.git"
