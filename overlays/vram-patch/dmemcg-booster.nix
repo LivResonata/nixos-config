@@ -7,14 +7,14 @@
 
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "dmemcg-booster";
-  version = "0.1.2";
+  version = "0.1.3";
 
   src = fetchFromGitLab {
     domain = "gitlab.steamos.cloud";
     owner = "holo";
     repo = "dmemcg-booster";
     tag = finalAttrs.version;
-    hash = "sha256-qETBTccMJmB5IJPBK1sLTUdtpPfLFMKFwewLqpB/PgM=";
+    hash = "sha256-JDT+JKxgaETinIHiP0Pqb7fPNrvcI6AQu90nmoA/YuI=";
   };
 
   postPatch = ''
@@ -22,7 +22,7 @@ rustPlatform.buildRustPackage (finalAttrs: {
       --replace-fail /usr/bin/dmemcg-booster $out/bin/dmemcg-booster
   '';
 
-  cargoHash = "sha256-dIWUQoHB2nFvHvaq3aDWItifFKHBsJ6EJjIbrM/prIw=";
+  cargoHash = "sha256-NHK4734Jvi4RJieGn0RjYU0PzQFqaE4exHG77dmukig=";
 
   nativeBuildInputs = [
     pkg-config
