@@ -147,7 +147,7 @@
           extraPackages = with pkgs; [
             file
             ffmpeg
-            p7zip
+            _7zz
             jq
             poppler
             fd
@@ -170,7 +170,6 @@
         java.enable = true;
         iotop.enable = true;
         kdeconnect.enable = true;
-        thunderbird.enable = true;
         partition-manager.enable = true;
 
         appimage = {

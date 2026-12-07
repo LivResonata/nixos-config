@@ -54,8 +54,8 @@
 
           # Archival Utilities
           zip
+          _7zz
           lzip
-          p7zip
           unrar
           unzip
 
