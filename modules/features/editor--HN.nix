@@ -32,6 +32,7 @@
         nixfmt-tree # For use in projects or use the flake formatter.
 
         # Markdown
+        mpls
         markdown-oxide
 
         # TOML
