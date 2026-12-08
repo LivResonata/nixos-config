@@ -168,6 +168,18 @@
         inputs.home-manager.nixosModules.default
       ];
 
+      # ClamAV On-Access Configuration
+      ## Must only contain absolute paths.
+      ## Cannot be declared within Home Manager.
+      services.clamav.daemon.settings.OnAccessIncludePath =
+        if config.services.clamav.daemon.enable then
+          [
+            "/home/livresonata/Downloads"
+            "/home/livresonata/Videos/01 Videos (Maackia)"
+          ]
+        else
+          [ ];
+
       users = {
         mutableUsers = false;
 
