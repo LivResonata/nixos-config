@@ -82,7 +82,6 @@
             # TUI System Monitoring
             btop-rocm
             amdgpu_top
-            nvtopPackages.amd
           ];
 
           sessionVariables = lib.mkMerge [

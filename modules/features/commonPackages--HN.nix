@@ -94,6 +94,9 @@
           libnotify
           libva-utils
 
+          # TUI System Monitoring
+          nvtop
+
           # Utilities
           kdePackages.filelight
           kdePackages.partitionmanager
@@ -105,7 +108,6 @@
         ++ lib.optionals (!config.hardware.amdgpu.enable) [
           # TUI System Monitoring
           btop
-          nvtop
         ];
     };
 }
