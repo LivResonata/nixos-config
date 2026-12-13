@@ -11,7 +11,7 @@
     # qtengine: https://github.com/kossLAN/qtengine
   */
 
-  flake.nixosModules.noctaliaWithKDE =
+  flake.nixosModules.noctalia =
     {
       config,
       lib,
@@ -105,6 +105,14 @@
 
               #### Community
               hyprpicker # Color Picker by oldirtty
+
+              ### Luciole Dependencies
+              bat
+              bubblewrap
+              poppler-utils
+              ffmpegthumbnailer
+              xdg-terminal-exec
+              gsettings-desktop-schemas
             ]
             ++ lib.optionals cfg.kdeApps.enable (
               with pkgs.kdePackages;
@@ -131,7 +139,6 @@
                 kde-cli-tools
                 qtimageformats
                 dolphin-plugins
-                pkgs.ffmpegthumbnailer
 
                 ### `plasma6.nix` environment packages
                 ### See: https://github.com/NixOS/nixpkgs/blob/nixos-unstable/nixos/modules/services/desktop-managers/plasma6.nix
@@ -172,6 +179,7 @@
         };
 
         programs = {
+          dconf.enable = true;
           luciole.enable = true;
 
           noctalia = {
@@ -192,6 +200,7 @@
 
         services = {
           gvfs.enable = true;
+          gnome.glib-networking.enable = true;
 
           displayManager.noctalia-greeter = {
             /*

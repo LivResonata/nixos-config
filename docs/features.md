@@ -186,7 +186,7 @@ These are modules that are expected to be added to per-host and per-user configu
 | gnome           |         | ./desktopEnvironment | &check; |         |         | GNOME Desktop with GDM. |
 | mango           |         | ./desktopEnvironment | &check; |         | &check; | Mango, a fast, feature-rich Wayland compositor built on dwl. |
 | plasma          |         | ./desktopEnvironment | &check; |         |         | KDE Plasma with Plasma Login Manager. |
-| noctaliaWithKDE |         | ./desktopEnvironment/add-ons | &check; |         | &check; | Noctalia Shell and Greeter with KDE applications. |
+| noctalia        |         | ./desktopEnvironment/add-ons | &check; |         | &check; | Noctalia, a family of native Wayland projects that feel like one desktop.  |
 | amdgpu          |         | ./hardware           | &check; |         | &check; | AMDGPU graphic defaults and PPFeatureMask safeties. |
 | theming         | &check; | ./theming            |         | &check; |         | Cursor, font options, icon packs, and Stylix options. |
 | antivirus       | | | &check; |         |         | ClamAV daemon without auto-scanning. |

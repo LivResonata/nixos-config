@@ -29,7 +29,7 @@
           # Features
           ## In order of ascending folder-file names.
           audio # folder: audio
-          noctaliaWithKDE # folder: desktopEnvironment/add-ons
+          noctalia # folder: desktopEnvironment/add-ons
           # gnome # folder: desktopEnvironment
           mango # folder: desktopEnvironment
           # niri # folder: desktopEnvironment
