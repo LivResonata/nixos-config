@@ -90,6 +90,7 @@
       hardware.performance.dmemcg.enable = false;
       services.pipewire.virtSurround.enable = true;
       virtualisation.features.waydroid.enable = false;
+      programs.mango.graphicsCompatibility.enable = true;
       ## Strings and Other Types
       hardware.performance.swapMode = "zswap";
       programs.niri.package = lib.mkForce pkgs.niri_git; # Provided from Chaotic-Nyx.
