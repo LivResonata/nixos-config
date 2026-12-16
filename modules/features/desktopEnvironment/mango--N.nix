@@ -118,12 +118,10 @@
             ];
 
             config.mango = {
-              "default" = lib.mkForce [ "gtk" ];
-              "org.freedesktop.impl.portal.Secret" = lib.mkForce [ "gnome-keyring" ];
-              "org.freedesktop.impl.portal.Inhibit" = lib.mkForce [ "gtk" ];
-              "org.freedesktop.impl.portal.ScreenCast" = lib.mkForce [ "wlr" ];
-              "org.freedesktop.impl.portal.Screenshot" = lib.mkForce [ "wlr" ];
-              "org.freedesktop.impl.portal.FileChooser" = lib.mkForce [ "kde" ];
+              "default" = [ "gtk" ];
+              "org.freedesktop.impl.portal.Secret" = [ "gnome-keyring" ];
+              "org.freedesktop.impl.portal.ScreenCast" = [ "wlr" ];
+              "org.freedesktop.impl.portal.Screenshot" = [ "wlr" ];
             };
           };
         };
@@ -141,9 +139,6 @@
                   org.freedesktop.impl.portal.Secret=${
                     config.xdg.portal.config.mango."org.freedesktop.impl.portal.Secret"
                   };
-                  org.freedesktop.impl.portal.Inhibit=${
-                    config.xdg.portal.config.mango."org.freedesktop.impl.portal.Inhibit"
-                  };
                   org.freedesktop.impl.portal.ScreenCast=${
                     config.xdg.portal.config.mango."org.freedesktop.impl.portal.ScreenCast"
                   };
@@ -151,7 +146,7 @@
                     config.xdg.portal.config.mango."org.freedesktop.impl.portal.Screenshot"
                   };
                   org.freedesktop.impl.portal.FileChooser=${
-                    config.xdg.portal.config.mango."org.freedesktop.impl.portal.FileChooser"
+                    config.xdg.portal.config.common."org.freedesktop.impl.portal.FileChooser"
                   };
                 '';
               };

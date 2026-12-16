@@ -115,6 +115,15 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    ## Umbriel - A Wayland compositor designed for daily use, with scrolling, dwindle, master, and stacking layouts.
+    umbriel = {
+      # Point to the latest Git commit. May have cache misses.
+      # url = "github:noctalia-dev/umbriel";
+
+      # Point to the latest cached Git commit from Umbriel's Cachix.
+      url = "github:noctalia-dev/umbriel/cachix";
+    };
+
     ## Zen Browser for Nix - by 0xc000022070
     zen-browser = {
       # Remove the `/beta` directory to allow Twilight branch to sync

@@ -50,15 +50,13 @@
           extraPortals = with pkgs; [
             xdg-desktop-portal-gtk
             xdg-desktop-portal-gnome
-            kdePackages.xdg-desktop-portal-kde
           ];
 
           config.niri = {
-            "default" = lib.mkForce [ "gnome" ];
-            "org.freedesktop.impl.portal.Access" = lib.mkForce [ "gtk" ];
-            "org.freedesktop.impl.portal.Secret" = lib.mkForce [ "gnome-keyring" ];
-            "org.freedesktop.impl.portal.FileChooser" = lib.mkForce [ "kde" ];
-            "org.freedesktop.impl.portal.Notification" = lib.mkForce [ "gtk" ];
+            "default" = [ "gnome" ];
+            "org.freedesktop.impl.portal.Access" = [ "gtk" ];
+            "org.freedesktop.impl.portal.Secret" = [ "gnome-keyring" ];
+            "org.freedesktop.impl.portal.Notification" = [ "gtk" ];
           };
         };
       };
@@ -80,7 +78,7 @@
                   config.xdg.portal.config.niri."org.freedesktop.impl.portal.Secret"
                 };
                 org.freedesktop.impl.portal.FileChooser=${
-                  config.xdg.portal.config.niri."org.freedesktop.impl.portal.FileChooser"
+                  config.xdg.portal.config.common."org.freedesktop.impl.portal.FileChooser"
                 };
                 org.freedesktop.impl.portal.Notification=${
                   config.xdg.portal.config.niri."org.freedesktop.impl.portal.Notification"

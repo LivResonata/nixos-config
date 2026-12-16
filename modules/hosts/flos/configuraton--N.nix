@@ -34,6 +34,7 @@
           mango # folder: desktopEnvironment
           # niri # folder: desktopEnvironment
           # plasma # folder: desktopEnvironment
+          umbriel # folder: desktopEnvironment
           amdgpu # folder: hardware
           antivirus
           commonPackages

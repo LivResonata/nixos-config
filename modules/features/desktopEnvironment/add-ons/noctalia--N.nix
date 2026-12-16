@@ -238,6 +238,15 @@
             enable = true;
             fallbackCursorThemes = [ "breeze_cursors" ];
           };
+
+          portal = {
+            config.common = {
+              "org.freedesktop.impl.portal.FileChooser" = [
+                "luciole"
+                "gtk"
+              ];
+            };
+          };
         };
 
         home-manager.sharedModules = [
