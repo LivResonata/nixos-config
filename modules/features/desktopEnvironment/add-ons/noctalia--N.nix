@@ -130,6 +130,9 @@
                 dolphin # File Manager
                 filelight # Disk Space Visualizer
 
+                ### Terminal
+                konsole # Dependency of Dolphin File Manager
+
                 ### Additional functionalities and plugins
                 qtsvg
                 qtbase
